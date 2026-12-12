@@ -763,9 +763,9 @@
 
 <script type="text/html" data-help-name="get-onstar-plan">
     <p>Retrieve current OnStar subscription plan information (v3 API).
-        <br><br>Returns details about your active OnStar subscription including offers, active plans, orders, plan expiry info, and OnStar account status.
+        <br><br>Returns details about your active OnStar subscription including plan info and OnStar account status.
     </p>
-    <p><strong>Note:</strong> The OnStar API only returns plan detail fields (<code>planInfo</code>, <code>planExpiryInfo</code>, <code>activePlans</code>, <code>orders</code>, <code>offers</code>) for primary account holders. Shared accounts will receive <code>onstarInfo</code> with the active status but plan details will be empty or may return partial errors that are handled gracefully.</p>
+    <p><strong>Note:</strong> The OnStar API only returns plan detail fields (<code>planInfo</code>) for primary account holders. Shared accounts will receive <code>onstarInfo</code> with the active status but plan details will be empty or may return partial errors that are handled gracefully. <code>offers</code>, <code>activePlans</code>, <code>orders</code> and <code>planExpiryInfo</code> are no longer returned.</p>
 </script>
 
 <script type="text/html" data-template-name="get-sxm-subscription-info">
@@ -780,8 +780,8 @@
 </script>
 
 <script type="text/html" data-help-name="get-sxm-subscription-info">
-    <p>Retrieve SiriusXM satellite radio subscription information (v3 API).
-        <br><br>Returns subscription details including device ID, subscription status, channel account details, and deactivation info.
+    <p><strong>Deprecated.</strong> SiriusXM subscription information is no longer available from the OnStar API.
+        <br><br>This node makes no network request and returns <code>{ deprecated: true, deprecationWarning, data: { vehicleDetails: { sxmSubscriptionInfo: null } } }</code>.
     </p>
 </script>
 

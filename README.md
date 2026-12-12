@@ -127,9 +127,10 @@ The v3 API provides:
 - Get OnStar Plan
 - Get Vehicle Recall Info
 - Get Warranty Info
-- Get SXM Subscription Info
+- Get SXM Subscription Info (deprecated)
 
-> **Note:** The OnStar API only returns plan detail fields (`planInfo`, `planExpiryInfo`, `activePlans`, `orders`, `offers`) for primary account holders. Shared accounts will receive `onstarInfo` with the active status but plan details will be empty or may return partial errors that are handled gracefully.
+> **Note:** The OnStar API only returns plan detail fields (`planInfo`) for primary account holders. Shared accounts will receive `onstarInfo` with the active status but plan details will be empty or may return partial errors that are handled gracefully. `offers`, `activePlans`, `orders` and `planExpiryInfo` are no longer returned.
+> **Note:** SiriusXM subscription information is no longer available from the OnStar API. The Get SXM Subscription Info node returns `sxmSubscriptionInfo: null` with `deprecated: true` and a `deprecationWarning`, without making a network request.
 
 ### EV Charging Control (v3 API)
 

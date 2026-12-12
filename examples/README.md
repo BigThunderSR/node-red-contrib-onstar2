@@ -108,15 +108,15 @@ Contains cleaned, structured data for easy use in your flows.
   }
   ```
 
-- **Get SXM Subscription Info**:
+- **Get SXM Subscription Info** (deprecated; SiriusXM data is no longer available):
 
   ```json
   {
-    "vehicleDetails": {
-      "sxmSubscriptionInfo": {
-        "deviceId": "device-123",
-        "subscriptionStatus": "ACTIVE",
-        "channelAccount": "SXM-12345"
+    "deprecated": true,
+    "deprecationWarning": "...",
+    "data": {
+      "vehicleDetails": {
+        "sxmSubscriptionInfo": null
       }
     }
   }
@@ -153,11 +153,11 @@ The example flow includes all available nodes:
 - **Get OnStar Plan** - Returns current OnStar subscription plan information
 - **Get Vehicle Recall Info** - Check for any active recalls on your vehicle
 - **Get Warranty Info** - Returns vehicle warranty information
-- **Get SXM Subscription Info** - Returns SiriusXM subscription information
+- **Get SXM Subscription Info** - Deprecated; always returns `sxmSubscriptionInfo: null`
 - **Diagnostics** - Returns comprehensive vehicle diagnostic data (v3 API)
 - **Get Vehicle Location** - Returns GPS coordinates, velocity, and timestamp
 
-> **Note:** The OnStar API only returns plan detail fields (`planInfo`, `planExpiryInfo`, `activePlans`, `orders`, `offers`) for primary account holders. Shared accounts will receive `onstarInfo` with the active status but plan details will be empty or may return partial errors that are handled gracefully.
+> **Note:** The OnStar API only returns plan detail fields (`planInfo`) for primary account holders. Shared accounts will receive `onstarInfo` with the active status but plan details will be empty or may return partial errors that are handled gracefully. `offers`, `activePlans`, `orders` and `planExpiryInfo` are no longer returned.
 
 #### Vehicle Control
 
