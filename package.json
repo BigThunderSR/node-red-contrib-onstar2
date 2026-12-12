@@ -31,7 +31,7 @@
     "axios": "^1.22.0",
     "chromium-bidi": "^15.0.0",
     "jsonwebtoken": "^9.0.3",
-    "onstarjs2": "^2.16.8",
+    "onstarjs2": "^2.17.0",
     "uuid": "^14.0.3"
   },
   "node-red": {
