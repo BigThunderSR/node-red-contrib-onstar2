@@ -41,7 +41,7 @@
     }
   },
   "engines": {
-    "node": ">=22.23.3"
+    "node": ">=26.15.0"
   },
   "repository": {
     "type": "git",
