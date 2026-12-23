@@ -6,7 +6,7 @@ jobs:
   update-flow-library:
     runs-on: ubuntu-latest
     steps: 
-     - uses: BigThunderSR/update-package-node-red-flow-library-action@39f8f0e0b1db031da45109541c37a9792fdc8687 # v1.3.24
+     - uses: BigThunderSR/update-package-node-red-flow-library-action@758719852d75ccdc401d92c0f96e139c1e5f166a # v1.3.25
        with:         
          package-name: 'node-red-contrib-onstar2'
          #delay-run-ms: 10000
